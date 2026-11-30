@@ -9124,7 +9124,7 @@
         "0": {
           "json": {
             "name": "Chiri Final Boss",
-            "description": "La cantera flota en una grieta de portales. Levantá rocas, lanzalas al monstruo, esquivá las embestidas y agotale su energia para cerrar las grietas y vovler a casa.",
+            "description": "The quarry floats in a rift full of portals. Pick up rocks, hurl them at the monster, and dodge its charges. Drain its energy to seal the rifts and make it back home.",
             "thumbnail": "assets/images/chiri-final-boss-thumbnail.jpg",
             "ageRating": "A",
             "categories": [
@@ -9136,10 +9136,6 @@
               "chiri"
             ],
             "layout": {
-              "base": {
-                "x": 0,
-                "y": 0
-              },
               "parcels": [
                 {
                   "x": 0,
@@ -9213,7 +9209,11 @@
                   "x": 2,
                   "y": 5
                 }
-              ]
+              ],
+              "base": {
+                "x": 0,
+                "y": 0
+              }
             },
             "silenceVoiceChat": false,
             "disablePortableExperiences": false,
