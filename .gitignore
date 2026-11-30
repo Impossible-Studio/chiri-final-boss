@@ -1,0 +1,15 @@
+node_modules/
+bin/
+build.json
+*.log
+.env
+.env.*
+.editor/
+.cursor/
+.vscode/
+art/
+*.blend
+*.fbx
+*.zip
+*.rar
+.DS_Store
